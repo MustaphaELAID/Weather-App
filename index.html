@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="index.css">
+  <title>Weather app</title>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=Barlow+Semi+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=DM+Serif+Display:ital@0;1&family=Inconsolata:wdth,wght@72.1,200..900&family=Manrope:wght@200..800&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Red+Hat+Text:ital,wght@0,300..700;1,300..700&family=Rubik:ital,wght@0,300..900;1,300..900&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+    </style>
+
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=Barlow+Semi+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=DM+Serif+Display:ital@0;1&family=Inconsolata:wdth,wght@72.1,200..900&family=Manrope:wght@200..800&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Red+Hat+Text:ital,wght@0,300..700;1,300..700&family=Rubik:ital,wght@0,300..900;1,300..900&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+  </style>
+</head>
+<body>
+
+<main>
+
+<div class="header">
+  <img src="assets/images/logo.svg" alt="logo" class="logo">
+  <div class="unit">
+    <img src="assets/images/icon-units.svg" alt="">
+    <p>Units</p>
+    <img src="assets/images/icon-dropdown.svg" alt="">
+  </div>
+</div>
+
+<h4>How's the sky looking today?</h4>
+
+<div class="research" id="research">
+  <label for="text" class="search" >
+    <img src="assets/images/icon-search.svg" alt="">
+    <input type="text" name="text" placeholder="Search for a place..." id="cities">
+  </label>
+  <button id="search">Search</button>
+</div>
+
+
+<section class="container">
+
+<section class="first-part">
+<div class="details">
+  <div class="city">
+    <!-- <img src="assets/images/bg-today-small.svg" alt="" class="small"> -->
+    <p class="active">Berlin, Germany</p>
+    <p class="unactive">Tuesday, Aug 5, 2025</p>
+  </div>
+  <div class="degree">
+    <img src="assets/images/icon-sunny.webp" alt="">
+    <p>20&deg;</p>
+  </div>
+</div>
+
+
+<section class="weather-metrics">
+  <div class="feels">
+    <p class="feels-like">Feels like</p><br>
+    <p class="weather-deg">18&deg;</p>
+  </div>
+
+  <div class="humidity">
+    <p class="humidity-text">Humidity</p><br>
+    <p class="weather-deg">46&#37;</p>
+  </div>
+
+  <div class="wind">
+   <p class="wind-text">Wind</p><br>
+   <p class="weather-deg">14 km/h</p>
+  </div>
+
+  <div class="precipition">
+    <p class="pre">Precipitation</p><br>
+    <p class="weather-deg">0 mm</p>
+  </div>
+</section>
+
+
+<h3>Daily forecast</h3>
+<section class="Daily-Stats">
+  <div class="days">
+
+  <div class="tue">
+    <p>Tue</p>
+    <img src="assets/images/icon-rain.webp" alt="rain">
+    <div class="degr">
+      <p>20&deg;</p>
+      <p>14&deg;</p>
+    </div>
+  </div>
+  
+    <div class="wed">
+      <p>Wed</p>
+      <img src="assets/images/icon-drizzle.webp" alt="drizzle">
+      <div class="degr">
+        <p>21&deg;</p>
+        <p>15&deg;</p>
+      </div>
+    </div>
+    
+    <div class="thu">
+      <p>Thu</p>
+      <img src="assets/images/icon-sunny.webp" alt="sunny">
+      <div class="degr">
+        <p>24&deg;</p>
+        <p>14&deg;</p>
+      </div>
+    </div>
+    
+    <div class="fri">
+      <p>Fri</p>
+      <img src="assets/images/icon-partly-cloudy.webp" alt="partly-cloudy">
+      <div class="degr">
+        <p>25&deg;</p>
+        <p>13&deg;</p>
+      </div>
+    </div>
+    
+    <div class="sat">
+      <p>Sat</p>
+      <img src="assets/images/icon-storm.webp" alt="storm">
+      <div class="degr">
+        <p>21&deg;</p>
+        <p>15&deg;</p>
+      </div>
+    </div>
+    
+    <div class="sun">
+      <p>Sun</p>
+      <img src="assets/images/icon-snow.webp" alt="snow">
+      <div class="degr">
+        <p>25&deg;</p>
+        <p>16&deg;</p>
+      </div>
+    </div>
+    
+    <div class="mon">
+      <p>Mon</p>
+      <img src="assets/images/icon-fog.webp" alt="fog">
+      <div class="degr">
+        <p>24&deg;</p>
+        <p>15&deg;</p>
+      </div>
+    </div>
+  </div>
+  </section>
+</section>
+  
+  <section class="hourly">
+    <div class="title">
+      <p>Hourly forecast</p>
+      <div class="day">
+        <p>Tuesday</p>
+        <img src="assets/images/icon-dropdown.svg" alt="">
+      </div>
+    </div>
+
+    <div class="hours">
+
+    <div class="first-hour">
+      <div class="first">
+        <img src="assets/images/icon-overcast.webp" alt="">
+        <p>3 PM</p>
+      </div>
+      <div class="deg">
+        <p>20&deg;</p>
+      </div>
+    </div>
+
+    <div class="second-hour">
+      <div class="second">
+        <img src="assets/images/icon-partly-cloudy.webp" alt="">
+        <p>4 PM</p>
+      </div>
+      <div class="deg"><p>20&deg;</p></div>
+    </div>
+
+    <div class="third-hour">
+      <div class="third">
+        <img src="assets/images/icon-sunny.webp" alt="">
+        <p>5 PM</p>
+      </div>
+      <div class="deg"><p>20&deg;</p></div>
+    </div>
+
+    <div class="fourth-hour">
+      <div class="fourth">
+        <img src="assets/images/icon-overcast.webp" alt="">
+        <p>6 PM</p>
+      </div>
+      <div class="deg"><p>19&deg;</p></div>
+    </div>
+
+    <div class="fifth-hour">
+      <div class="fifth">
+        <img src="assets/images/icon-snow.webp" alt="">
+        <p>7 PM</p>
+      </div>
+      <div class="deg"><p>18&deg;</p></div>
+    </div>
+
+    <div class="sixth-hour">
+      <div class="sixth">
+        <img src="assets/images/icon-fog.webp" alt="">
+        <p>8 PM</p>
+      </div>
+      <div class="deg"><p>18&deg;</p></div>
+    </div>
+
+    <div class="seventh-hour">
+      <div class="seventh">
+        <img src="assets/images/icon-snow.webp" alt="">
+        <p>9 PM</p>
+      </div>
+      <div class="deg"><p>17&deg;</p></div>
+    </div>
+
+    <div class="ninth-hour">
+      <div class="ninth">
+        <img src="assets/images/icon-overcast.webp" alt="">
+        <p>10 PM</p>
+      </div>
+      <div class="deg"><p>17&deg;</p></div>
+    </div>
+  </div>
+  </section>
+
+</section>
+</main>
+<script src="index.js"></script>
+</body>
+</html>
